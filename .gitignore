@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated/local research outputs
+data/
+gaze_outputs/
+*.csv
+*.log
+
+# Optional local calibration outputs
+screen_mapping_coefficients.npy
